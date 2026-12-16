@@ -1,0 +1,51 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6">
+        <animate attributeName="stop-color" values="#8b5cf6;#ec4899;#38bdf8;#8b5cf6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#8b5cf6;#ec4899;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ec4899">
+        <animate attributeName="stop-color" values="#ec4899;#38bdf8;#8b5cf6;#ec4899" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="210" rx="16" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="896" height="206" rx="14" stroke="url(#accentGrad)" stroke-width="2.5" fill="none"/>
+
+  <!-- Subtle animated orbital rings -->
+  <circle cx="145" cy="105" r="54" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="10 6" opacity="0.85">
+    <animateTransform attributeName="transform" type="rotate" from="0 145 105" to="360 145 105" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="145" cy="105" r="38" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.7">
+    <animateTransform attributeName="transform" type="rotate" from="360 145 105" to="0 145 105" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <polygon points="145,75 171,105 145,135 119,105" stroke="url(#accentGrad)" stroke-width="2.5" fill="rgba(139,92,246,0.12)">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="145" cy="105" r="7" fill="#38bdf8">
+    <animate attributeName="r" values="6;9;6" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Title & Subtitle -->
+  <text x="235" y="95" fill="#f8fafc" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">
+    Alch3myOS
+  </text>
+  <rect x="235" y="109" width="260" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="width" values="180;340;180" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="235" y="138" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="16" font-weight="500">
+    Android 17 Custom ROM • ArcaniumUI • Pixel-First Engineering
+  </text>
+  <text x="235" y="164" fill="#94a3b8" font-family="monospace" font-size="13">
+    branch: 17  |  builds: OFFICIAL  |  ota: automated
+  </text>
+</svg>
