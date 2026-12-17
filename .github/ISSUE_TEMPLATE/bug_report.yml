@@ -1,0 +1,92 @@
+name: Bug report
+description: Something on Alch3myOS doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. A log makes most bugs fixable, so please attach one (how: see SUPPORT.md).
+        Quick questions are faster in the Telegram group: https://t.me/Alch3myDiscussion
+  - type: dropdown
+    id: device
+    attributes:
+      label: Phone
+      options:
+        - Pixel 8 (shiba)
+        - Pixel 8 Pro (husky)
+        - Pixel 8a (akita)
+        - Pixel 9 (tokay)
+        - Pixel 9 Pro (caiman)
+        - Pixel 9 Pro XL (komodo)
+        - Pixel 9a (tegu)
+        - Pixel 10 (frankel)
+        - Pixel 10 Pro (blazer)
+        - Pixel 10 Pro XL (mustang)
+        - Pixel 10a (stallion)
+        - Pixel 11 (cubs)
+        - Pixel 11 Pro (grizzly)
+        - Pixel 11 Pro XL (kodiak)
+        - Other / unofficial build
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: The zip you flashed (its name is also in Settings → About phone).
+      placeholder: Alch3myOS-1.1-grizzly-OFFICIAL-20261217-1200.zip
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - Clean flash (data wiped)
+        - Dirty flash over an older Alch3myOS build
+        - OTA update from the Updater
+    validations:
+      required: true
+  - type: dropdown
+    id: root
+    attributes:
+      label: Root or mods
+      options:
+        - None
+        - Magisk
+        - KernelSU / APatch
+        - Other mods or a custom kernel
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead. Screenshots or a screen recording help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Drag a logcat or bug report file here, or paste a link. Long logs as a file, please.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I'm on the newest build for my phone.
+          required: true
+        - label: I searched the open issues and this isn't one of them.
+          required: true
+        - label: It still happens without root modules or other mods (or I said which ones above).

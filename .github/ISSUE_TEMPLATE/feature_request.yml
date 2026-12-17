@@ -1,0 +1,43 @@
+name: Feature request
+description: An idea that would make Alch3myOS better.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you'd like, and where it would go (ArcaniumUI, Settings, Quick Settings, the lock screen, ...).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: What it lets you do that you can't today.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Mock-ups, screenshots, or where you've seen something like it.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Your phone
+      options:
+        - Pixel 8 (shiba)
+        - Pixel 8 Pro (husky)
+        - Pixel 8a (akita)
+        - Pixel 9 (tokay)
+        - Pixel 9 Pro (caiman)
+        - Pixel 9 Pro XL (komodo)
+        - Pixel 9a (tegu)
+        - Pixel 10 (frankel)
+        - Pixel 10 Pro (blazer)
+        - Pixel 10 Pro XL (mustang)
+        - Pixel 10a (stallion)
+        - Pixel 11 (cubs)
+        - Pixel 11 Pro (grizzly)
+        - Pixel 11 Pro XL (kodiak)
+        - Other / unofficial build

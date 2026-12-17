@@ -43,9 +43,9 @@
     <animate attributeName="width" values="180;340;180" dur="6s" repeatCount="indefinite"/>
   </rect>
   <text x="235" y="138" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, Cantarell, sans-serif" font-size="16" font-weight="500">
-    Android 17 Custom ROM • ArcaniumUI • Pixel-First Engineering
+    Android 17 for Google Pixel • ArcaniumUI • Built-in OTA Updates
   </text>
   <text x="235" y="164" fill="#94a3b8" font-family="monospace" font-size="13">
-    branch: 17  |  builds: OFFICIAL  |  ota: automated
+    devices: Pixel 8 – 11  |  branch: 17  |  builds: OFFICIAL
   </text>
 </svg>

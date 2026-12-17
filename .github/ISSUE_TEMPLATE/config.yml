@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://t.me/Alch3myDiscussion
+    about: Install help, how-tos and quick questions get answered faster in the Telegram group.
+  - name: Install guides and downloads
+    url: https://alch3myos.github.io
+    about: Every phone's downloads, install steps and changelog.
+  - name: Report a security problem
+    url: https://github.com/Alch3myOS/.github/blob/17/SECURITY.md
+    about: Please don't open a public issue for security problems.
